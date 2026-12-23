@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none';">
+  <title>Seclusa F-Droid Repo</title>
+  <link rel="icon" href="repo/icons/repo-icon.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #141414;
+      --muted: #5a5a5a;
+      --card: rgba(255, 255, 255, 0.9);
+      --border: rgba(249, 115, 22, 0.28);
+      --accent: #f97316;
+      --accent-fg: #ffffff;
+      --line: rgba(249, 115, 22, 0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0c0d;
+        --fg: #f3f3f4;
+        --muted: #a1a1aa;
+        --card: rgba(22, 22, 24, 0.9);
+        --border: rgba(249, 115, 22, 0.32);
+        --line: rgba(249, 115, 22, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, sans-serif;
+      color: var(--fg);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 0% 0%, rgba(249, 115, 22, 0.16), transparent 45%),
+        repeating-linear-gradient(to bottom, transparent 0, transparent 31px, var(--line) 31px, var(--line) 32px);
+      line-height: 1.5;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.9rem; }
+    .lead { margin: 0 0 1.5rem; color: var(--muted); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--accent-fg);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.7rem 1.15rem;
+      border-radius: 10px;
+    }
+    .btn:hover { opacity: 0.92; }
+    .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 1rem 0 0.25rem;
+    }
+    code {
+      display: block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+      word-break: break-all;
+      background: rgba(128, 128, 128, 0.12);
+      padding: 0.55rem 0.7rem;
+      border-radius: 8px;
+    }
+    .apps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .app {
+      display: flex;
+      gap: 0.9rem;
+      align-items: flex-start;
+    }
+    .app img {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      flex: 0 0 auto;
+    }
+    .app h2 { margin: 0 0 0.2rem; font-size: 1.1rem; }
+    .app p { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.92rem; }
+    .app a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .app a:hover { text-decoration: underline; }
+    footer { color: var(--muted); font-size: 0.85rem; margin-top: 1.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Seclusa F-Droid Repo</h1>
+    <p class="lead">Private, offline-first Android APKs for Seclusa Notes and Seclusa Calendar. No accounts, no trackers, no internet permission.</p>
+
+    <section class="card">
+      <a class="btn" href="fdroidrepos://ambr3.github.io/fdroid/repo?fingerprint=B6404B1A385999B08F7F9D4C967F7F0A28DC08453839AFB36A0028CF0085EBE1">Add to F-Droid</a>
+      <div class="label">Repository URL</div>
+      <code>https://ambr3.github.io/fdroid/repo</code>
+      <div class="label">SHA-256 Fingerprint</div>
+      <code>B6:40:4B:1A:38:59:99:B0:8F:7F:9D:4C:96:7F:7F:0A:28:DC:08:45:38:39:AF:B3:6A:00:28:CF:00:85:EB:E1</code>
+    </section>
+
+    <section class="apps">
+      <article class="card app">
+        <img src="repo/icons/dev.seclusa.notes.219.png" alt="Seclusa Notes icon" width="56" height="56">
+        <div>
+          <h2>Seclusa Notes</h2>
+          <p>v0.2.19 &middot; GPL-3.0 &middot; Private offline notebook</p>
+          <a href="repo/dev.seclusa.notes_219.apk">Download APK</a>
+        </div>
+      </article>
+
+      <article class="card app">
+        <img src="repo/icons/dev.seclusa.calendar.322.png" alt="Seclusa Calendar icon" width="56" height="56">
+        <div>
+          <h2>Seclusa Calendar</h2>
+          <p>v0.3.22 &middot; GPL-3.0 &middot; Private offline calendar</p>
+          <a href="repo/dev.seclusa.calendar_322.apk">Download APK</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      Open source under GPL-3.0. All data stays on your device.
+    </footer>
+  </main>
+</body>
+</html>

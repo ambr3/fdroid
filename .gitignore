@@ -1,0 +1,13 @@
+# Never commit signing keys or local config containing keystore passwords
+keystore.p12
+*.p12
+*.jks
+*.keystore
+config.yml
+
+# F-Droid working directories
+tmp/
+archive/
+unsigned/
+stats/
+.fdroid-cache/

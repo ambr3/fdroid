@@ -1,0 +1,18 @@
+Categories:
+  - Writing
+License: GPL-3.0-only
+AuthorName: Seclusa
+WebSite: https://ambr3.github.io/notes/
+SourceCode: https://github.com/ambr3/notes
+IssueTracker: https://github.com/ambr3/notes/issues
+
+AutoName: Seclusa Notes
+Name: Seclusa Notes
+Summary: Private offline notebook with no internet permission
+Description: |-
+  A private notebook for your phone.
+
+  - Write text notes, checklists, and drawings.
+  - Organise notes with labels, pins, archive, and bin.
+  - Save or share a backup (with optional password protection) and restore it later.
+  - No accounts, no trackers, no adverts, and no INTERNET permission — Android blocks all network access.

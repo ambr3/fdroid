@@ -1,0 +1,151 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Seclusa F-Droid Repo"
+    },
+    "description": {
+      "en-US": "Private, offline-first Android APKs for Seclusa Notes and Seclusa Calendar. No accounts, no trackers, no internet permission."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons-640/repo-icon.png",
+        "sha256": "9eb1462f5006a16e2ee9a8dcb5e8930be3bc1ce8fece95d097c76099bdc65365",
+        "size": 19577
+      }
+    },
+    "address": "https://ambr3.github.io/fdroid/repo",
+    "timestamp": 1798042095013,
+    "categories": {
+      "Time": {
+        "name": {
+          "en-US": "Time"
+        }
+      },
+      "Writing": {
+        "name": {
+          "en-US": "Writing"
+        }
+      }
+    }
+  },
+  "packages": {
+    "dev.seclusa.calendar": {
+      "metadata": {
+        "added": 1798042094713,
+        "lastUpdated": 1798042094713,
+        "categories": [
+          "Time"
+        ],
+        "license": "GPL-3.0-only",
+        "name": {
+          "en-US": "Seclusa Calendar"
+        },
+        "summary": {
+          "en-US": "Private offline calendar with no internet permission"
+        },
+        "description": {
+          "en-US": "A private calendar for your phone.\n\n- Month, week, year, and list views.\n- Add events with a time, colour, note, and repeat.\n- Keep track of holidays, countdowns, and birthdays.\n- Save or share a backup (with optional password protection) or export as a calendar file.\n- No accounts, no trackers, no adverts, and no INTERNET permission — Android blocks all network access."
+        },
+        "preferredSigner": "bf039198b70f39aec64531dff3caba99a12f4849429af791e27a0bd7dda88bf1",
+        "authorName": "Seclusa",
+        "webSite": "https://ambr3.github.io/calendar/",
+        "sourceCode": "https://github.com/ambr3/calendar",
+        "issueTracker": "https://github.com/ambr3/calendar/issues",
+        "icon": {
+          "en-US": {
+            "name": "/icons-640/dev.seclusa.calendar.322.png",
+            "sha256": "5e46212c2a5a35fd40f052058c287ef9b50250bcc5b7670c610ddf460ddcd5a1",
+            "size": 10815
+          }
+        }
+      },
+      "versions": {
+        "5d2e27bff3b02e3d70b1ce28bf8dc3dc85d1cdd02e882c7585e8c274ba3768d1": {
+          "added": 1798042094713,
+          "file": {
+            "name": "/dev.seclusa.calendar_322.apk",
+            "sha256": "5d2e27bff3b02e3d70b1ce28bf8dc3dc85d1cdd02e882c7585e8c274ba3768d1",
+            "size": 5134589
+          },
+          "manifest": {
+            "versionName": "0.3.22",
+            "versionCode": 322,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "bf039198b70f39aec64531dff3caba99a12f4849429af791e27a0bd7dda88bf1"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "dev.seclusa.calendar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "dev.seclusa.notes": {
+      "metadata": {
+        "added": 1798042094770,
+        "lastUpdated": 1798042094770,
+        "categories": [
+          "Writing"
+        ],
+        "license": "GPL-3.0-only",
+        "name": {
+          "en-US": "Seclusa Notes"
+        },
+        "summary": {
+          "en-US": "Private offline notebook with no internet permission"
+        },
+        "description": {
+          "en-US": "A private notebook for your phone.\n\n- Write text notes, checklists, and drawings.\n- Organise notes with labels, pins, archive, and bin.\n- Save or share a backup (with optional password protection) and restore it later.\n- No accounts, no trackers, no adverts, and no INTERNET permission — Android blocks all network access."
+        },
+        "preferredSigner": "02e3f427d1d46bc5634d7e27a5fad167dd2682ef8dfdbd0bf22bde3de4fabcb4",
+        "authorName": "Seclusa",
+        "webSite": "https://ambr3.github.io/notes/",
+        "sourceCode": "https://github.com/ambr3/notes",
+        "issueTracker": "https://github.com/ambr3/notes/issues",
+        "icon": {
+          "en-US": {
+            "name": "/icons-640/dev.seclusa.notes.219.png",
+            "sha256": "9eb1462f5006a16e2ee9a8dcb5e8930be3bc1ce8fece95d097c76099bdc65365",
+            "size": 19577
+          }
+        }
+      },
+      "versions": {
+        "89bd5759fbe30d23ead80201565a69e24931eae736689a886f5b787bc27647b2": {
+          "added": 1798042094770,
+          "file": {
+            "name": "/dev.seclusa.notes_219.apk",
+            "sha256": "89bd5759fbe30d23ead80201565a69e24931eae736689a886f5b787bc27647b2",
+            "size": 5154596
+          },
+          "manifest": {
+            "versionName": "0.2.19",
+            "versionCode": 219,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "02e3f427d1d46bc5634d7e27a5fad167dd2682ef8dfdbd0bf22bde3de4fabcb4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "dev.seclusa.notes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

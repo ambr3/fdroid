@@ -1,0 +1,19 @@
+Categories:
+  - Time
+License: GPL-3.0-only
+AuthorName: Seclusa
+WebSite: https://ambr3.github.io/calendar/
+SourceCode: https://github.com/ambr3/calendar
+IssueTracker: https://github.com/ambr3/calendar/issues
+
+AutoName: Seclusa Calendar
+Name: Seclusa Calendar
+Summary: Private offline calendar with no internet permission
+Description: |-
+  A private calendar for your phone.
+
+  - Month, week, year, and list views.
+  - Add events with a time, colour, note, and repeat.
+  - Keep track of holidays, countdowns, and birthdays.
+  - Save or share a backup (with optional password protection) or export as a calendar file.
+  - No accounts, no trackers, no adverts, and no INTERNET permission — Android blocks all network access.

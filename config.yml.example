@@ -1,0 +1,18 @@
+# Copy this file to config.yml (gitignored) and set your local keystore password.
+repo_url: "https://ambr3.github.io/fdroid/repo"
+repo_name: "Seclusa F-Droid Repo"
+repo_icon: "repo-icon.png"
+repo_description: >-
+  Private, offline-first Android APKs for Seclusa Notes and Seclusa Calendar.
+  No accounts, no trackers, no internet permission.
+
+archive_older: 0
+
+keystore: keystore.p12
+keystorepass: "CHANGE_ME"
+repo_keyalias: "seclusa-fdroid"
+keypass: "CHANGE_ME"
+keydname: "CN=Seclusa F-Droid, OU=Seclusa, O=Seclusa, L=Unknown, S=Unknown, C=GB"
+
+# Use workspace Android SDK build-tools
+sdk_path: "/home/ambr3/ambr3-dev/tools/android-sdk"
